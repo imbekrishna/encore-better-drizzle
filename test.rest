@@ -1,0 +1,18 @@
+curl -X POST http://localhost:4000/api/auth/sign-up/email \
+  -H "Content-Type: application/json" \
+  -d '{
+    "email": "user@example.com",
+    "password": "SecurePass123!",
+    "name": "John Doe"
+  }'
+###
+curl -X POST http://localhost:4000/api/auth/sign-in/email \
+  -H "Content-Type: application/json" \
+  -H "Origin: http://localhost:4000" \
+  -d '{
+    "email": "user@example.com",
+    "password": "SecurePass123!"
+  }'
+
+###
+GET http://localhost:4000/profile HTTP/1.1
